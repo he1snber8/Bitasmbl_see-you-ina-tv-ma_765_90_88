@@ -64,7 +64,7 @@ jobs:
 
           RESPONSE=$(curl -s \
             -w "\n%{http_code}" \
-            -X PUT https://012a-176-221-143-53.ngrok-free.app/projects/application-repo-init-complete \
+            -X PUT https://407d-176-221-143-53.ngrok-free.app/projects/application-repo-init-complete \
             -H "Content-Type: application/json" \
             -d "$PAYLOAD")
 
