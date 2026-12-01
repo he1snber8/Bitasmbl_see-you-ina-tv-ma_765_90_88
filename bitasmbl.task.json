@@ -1,0 +1,36 @@
+{
+  "branch": "bitasmbl/evaluations/9edf57c9-e92d-4147-b232-d8bc9f508505-01/12/2026-943-7/3",
+  "projectApplicationId": 90,
+  "projectApplicationLinkedRepoId": 88,
+  "files": [
+    {
+      "file": "frontend/src/views/customerView.tsx",
+      "requirementId": 943,
+      "fileActivity": {
+        "editEvents": 5,
+        "activeDurationSec": 25,
+        "idleBreaks": 2,
+        "editIntervals": {
+          "averageSec": 1024.8,
+          "medianSec": 1202,
+          "rapidEdits": 1,
+          "pauses": 2,
+          "longPauses": 2
+        },
+        "diffStats": {
+          "linesAdded": 20,
+          "linesDeleted": 7
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "b829a580e9e1a9ccd8b33562e572e29bc48bb311",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
